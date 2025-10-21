@@ -1,0 +1,179 @@
+body {
+    background-color: #000;
+    color: #0ff;
+    font-family: 'Orbitron', sans-serif;
+    margin: 0;
+    padding: 0;
+  }
+  .banner-et-menu {
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    top: 0;
+    left:0;
+    height: 50vh;
+  }
+  .img-banner {max-width: 100%;}
+  .menu {
+  display: flex;
+  justify-content: space-around;
+  }
+  .banner-tel{display: none;}
+  /*BURGER*/
+  .menubutt {display: none;
+  position: fixed;
+  top: 0;
+  right:0;
+  }
+  
+  .ouvrirmenu {background-color: white;
+    border: none;}
+    .menucote {
+      height: 100%;
+      width: 0;
+      position: fixed;
+      z-index: 1;
+      top: 0;
+      left: 0;
+      background-color: rgb(255, 0, 0);
+  
+      overflow-x: hidden;
+      transition: 2,5s;
+      padding-top: 60px;
+    }
+  
+  .cyber-btn {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1rem;
+    color: #0ff;
+    background: transparent;
+    border: 2px solid #0ff;
+    padding: 12px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+    text-transform: uppercase;
+    box-shadow: 0 0 10px #0ff, 0 0 40px rgba(0, 255, 255, 0.3);
+    transition: 0.3s ease-in-out;
+  }
+  
+  .cyber-btn:hover {
+    background-color: #0ff;
+    color: #000;
+    box-shadow: 0 0 20px #0ff, 0 0 60px #0ff;
+  }
+  
+ 
+  .menu {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+  }
+  .footer {
+    background-color: #0e0e0e;
+    color: #f1f1f1;
+    text-align: center;
+    padding: 30px 20px;
+    font-family: 'Courier New', Courier, monospace;
+    border-top: 2px solid #ff0055;
+    margin-top: 40px;
+}
+
+.footer-content p {
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+.footer a {
+    color: #ff4444;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+.social-icons {
+    margin-top: 15px;
+}
+
+.social-icons a {
+    margin: 0 10px;
+    display: inline-block;
+}
+
+.social-icons img {
+    width: 50px;
+    height: 50px;
+    transition: transform 0.3s ease, filter 0.3s ease;
+    filter: brightness(0.9) contrast(1.2);
+}
+
+.social-icons img:hover {
+    transform: scale(1.1);
+    filter: brightness(1.2) drop-shadow(0 0 5px #ff00ff);
+}
+
+  /*RESPONSIVE A PARTIR D'ICI*/
+@media screen and (max-width: 800px){
+    .banner-tel{display:none;}
+    .img-banner {max-width: 100%;
+    }
+    p {font-family: Arial, Helvetica, sans-serif;
+      font-size: 1em;
+      margin-left: 2vw;
+      text-align: justify;}
+      .menu {
+        display: none;
+        justify-content: space-around;
+        }
+    
+      .content {max-width: 60%;
+        margin-left: 20%;
+        padding: 1vh 1vw;
+        display:flex;}
+        .carprix {display:flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;}
+          .videopc {display:none;}
+          .videotel{display:flex;}
+        
+            /*BURGER*/
+    .menubutt {display: flex;
+      position: fixed;
+      top: 0;
+      right:0;
+      }
+     
+    .ouvrirmenu {background-color: rgb(10, 80, 86);
+        border: none;}
+        .menucote {
+          height: 100%;
+          width: 0;
+          position: fixed;
+          z-index: 1;
+          top: 0;
+          left: 0;
+          background-color: rgb(255, 0, 0);
+          
+          overflow-x: hidden;
+          transition: 2s;
+          padding-top: 60px;
+        }
+        .formulaire  {max-width: 60%;
+        }
+        .footer {
+          background-color: #0e0e0e;
+          color: #f1f1f1;
+          text-align: center;
+          padding: 30px 20px;
+          font-family: 'Courier New', Courier, monospace;
+          border-top: 2px solid #ff0055;
+          margin-top: 40px;
+      }
+      
+        
+
+  

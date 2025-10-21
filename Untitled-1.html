@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Curriculum Digitalis</title>
+
+  <!-- Lien vers le fichier CSS externe -->
+  <link rel="stylesheet" type="text/css" href="style.css">
+
+  <!-- Police Orbitron pour style techno -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="banner-et-menu">
+    <div class="banner">
+      <img class="img-banner" src="ress/siet_kazo.png" alt="Bannière">
+    </div>
+
+    <!-- Menu principal -->
+    <div class="menu">
+      <a href="#Profil Biologique"><button class="cyber-btn">Profil Biologique</button></a>
+      <a href="#Capacités"><button class="cyber-btn">Capacités</button></a>
+      <a href="#Logs de Mission"><button class="cyber-btn">Logs de Mission</button></a>
+      <a href="#Base de Données Académique"><button class="cyber-btn">Base de Données Académique</button></a>
+      <a href="#Sphères d’Intérêt"><button class="cyber-btn">Sphères d’Intérêt</button></a>
+    </div>
+
+    <!-- Menu burger -->
+    <div class="menubutt">
+      <button class="ouvrirmenu" onclick="openNav()">
+        <h2 style="color: rgb(125, 22, 22); margin: 0;">&#127937;</h2>
+      </button>
+    </div>
+
+    <div id="menupousse" class="menucote">
+      <a href="javascript:void(0)" class="fermermenu" onclick="closeNav()">
+        <h2 style="color: rgb(125, 22, 22); margin: 0;">&#127937;</h2>
+      </a>
+      <a href="#Profil Biologique"><button class="cyber-btn">Profil Biologique</button></a>
+      <a href="#Capacités"><button class="cyber-btn">Capacités</button></a>
+      <a href="#Logs de Mission"><button class="cyber-btn">Logs de Mission</button></a>
+      <a href="#Base de Données Académique"><button class="cyber-btn">Base de Données Académique</button></a>
+      <a href="#Sphères d’Intérêt"><button class="cyber-btn">Sphères d’Intérêt</button></a>
+    </div>
+  </div>
+
+  <!-- JavaScript du menu -->
+  <script>
+    function openNav() {
+      document.getElementById("menupousse").style.width = "100%";
+      document.querySelector(".menubutt").style.marginLeft = "100%";
+    }
+
+    function closeNav() {
+      document.getElementById("menupousse").style.width = "0";
+      document.querySelector(".menubutt").style.marginLeft = "0";
+    }
+  </script>
+
+  <!-- Sections de contenu -->
+  <div class="content1" id="Profil Biologique" style="margin-top: 20vh;">
+    <div class="carprix"><h1>Profil Biologique</h1></div>
+    <div class="cartext">
+      <p>mail: marieantoinetteenzo@gmail.com<br>
+      adresse: 39 rue du parc<br>
+      âge: 20 ans<br>
+      localisation: Pithiviers</p>
+    </div>
+  </div>
+
+  <div class="content" id="Capacités" style="margin-top: 20vh;">
+    <div class="carprix"><h1>Capacités</h1></div>
+    <div class="cartext">
+      <p>
+        entretien des locaux et du poste de travail<br>
+        respect des procédures d'hygiène et de sécurité<br>
+        plonge, découpe des produits, confection de desserts, préparation de plats<br>
+        cuisson des viandes<br>
+        réparation d'ordinateur<br>
+        installation de système d'exploitation
+      </p>
+    </div>
+  </div>
+
+  <div class="content1" id="Logs de Mission" style="margin-top: 20vh;">
+    <div class="cartext"><h1>Logs de Mission</h1></div>
+    <div class="cartext">
+      <!-- Insère ici tes expériences comme tu l’as déjà fait -->
+      <p> Juillet 2024: allo ordi bobo 45300 PITHIVIERS  <br>
+        activité:(creation de serveur,reparation de pc ).
+        <br>
+        <br>
+        décembre 2024: stage collége Mary Jackson 45300 DADONVILLE<br>
+        activité:(remise en état des locaux, éoluchages de légume, plonge, préparation du chaud et des déssert) .<br>
+        <br>
+        <br>
+        Juin 2022:stage  restaurant le manoa 45300 PITHIVIERS <br>
+        activité:(découpe ,mise en place pour le service friture cuisson remise en état des locaux).
+        <br>
+        <br>
+        Janvier 2022:stage restaurant l'atelier 45300 PITHIVIERS <br>
+        activité:(découpe ,mise en place pour le service friture cuisson remise en état des locaux).
+        <br>
+        <br>
+        Mai 2021 stage restaurant l'atelier 45300 PITHIVIERS <br>
+        activité:(découpe ,mise en place pour le service friture cuisson remise en état des locaux).
+        <br>
+        <br>
+        Mars 2020 Stage entreprise Maison Braat 45300 PITHIVIERS<br>
+        activité:(plonge épluchage de pomme de terre décorticage de crevette + remise en état des locaux).
+        <br>
+        <br>
+        Novembre 2019 Stage ESAT Les Cèdres 45300 Pithiviers <br>
+        activité:(rempotage, bouturage).
+        <br>
+        <br>
+        Juin 2018 Stage ESAT Les Cèdres 45300 Pithiviers<br> 
+        activité:(rempotage, bouturage).</p>
+    </div>
+  </div>
+
+  <div class="content" id="Base de Données Académique" style="margin-top: 20vh;">
+    <div class="carprix"><h1>Base de Données Académique</h1></div>
+    <div class="cartext">
+      <p>     
+        Juillet 2024 prepa métier du numérique et de l'informatique AFPA Montargie 
+         <br>
+         <br>
+         Septembre/2021/2022 CAP cuisine (certificat d'aptitude professionnelle ) lycée JEAN DE LA TAILLE  45300 Pithiviers 
+         <br>
+         <br>
+         Mars/2022 SST ( sauveteur secouriste du travail ) lycée JEAN DE LA TAILLE  45300 Pithiviers
+         <br>
+         <br>
+         Mars/2022 pix compétence en informatique lycée JEAN DE LA TAILLE 45300 Pithiviers
+         <br>
+         <br>
+         Février/2021 ASSR2 atestation de sécuriter routière  lycée JEAN DE LA TAILLE 45300 Pithiviers 
+         <br>
+         <br>
+         septembre/2019/2020 CFG ( certificat de formation génèral ) collége Denis Poisson 45300 Pithiviers
+         <br>
+         <br>
+         mars/2017 ASSR1 atestation de sécurité routière collége Denis Poisson 45300 Pithiviers<</p>
+    </div>
+  </div>
+
+  <div class="content1" id="Sphères d’Intérêt" style="margin-bottom: 20vh;">
+    <div class="cartext"><h1>Sphères d’Intérêt</h1></div>
+    <div class="cartext">
+      <p>
+        e-sport (Gentlemates, Vitality)<br>
+        Culture Manga (One Piece, Bleach, Fairy Tail)<br>
+        Jeux vidéo (One Piece Odyssey, Mario, Destiny, PUBG, NFS, Tower of Fantasy, Once Human)<br>
+        Formule 1 (Red Bull, Alpine, Ferrari, Mercedes, Haas)
+      </p>
+    </div>
+     <!--contact-->
+     <div class="formulaire" id="CONTACT" style=" margin-bottom: 20vh;">
+        <div class="formulaire">
+            <form method="post" action="mail.php"> 
+                <label for="nom"><h2>NOM, PRENOM</h2></label>
+                <input type="text" name="nom" value="NOM, PRENOM" onFocus="javascript:this.value=''" >
+                <!--le "name" doit etre recupéré dans le string php-->
+               
+                <label for="societe"><h2>SOCIETE</h2></label>
+                <input type="text" name="societe" value="SOCIETE" onFocus="javascript:this.value=''" >
+                
+                <label for="tel"><h2>TELEPHONE</h2></label>
+                <input type="text" name="tel" value="TELEPHONE" onFocus="javascript:this.value=''" >
+               
+                <label for="mail"><h2>E-MAIL</h2></label>
+                <input type="text" name="mail" VALUE="VOTRE MAIL" onFocus="javascript:this.value=''" >
+          
+                <label for="message"><h2>MESSAGE</h2></label>
+                <textarea name="message" onFocus="javascript:this.value=''" >Votre message..</textarea>
+                <br>
+                <input class="button" type="submit" value="ENVOYER">
+              </form></div>
+  <!-- ======= FOOTER ======= -->
+<footer class="footer">
+    <div class="footer-content">
+        <p>© 2025 Curriculum Digitalis - Conçu par Kazorium</p>
+        <p>Contact : <a href="mailto:marieantoinetteenzo@gmail.com">marieantoinetteenzo@gmail.com</a></p>
+        <div class="social-icons">
+            <a href="https://discord.com/channels/834003294837276722/834003706198360084" target="_blank" title="kazorium gaming chaine youtube">
+                <img src="ress/pngegg (1).png" alt="Discord" />
+            </a>
+            <a href="https://discord.com/channels/1295692837496557621/1301175220790493238" target="_blank" title="Nexus éterpunk">
+                <img src="ress/pngegg (1).png" alt="Discord" />
+            </a>
+            <a href="https://www.youtube.com/@kazoriumgaming" target="_blank" title="YouTube">
+                <img src="ress/pngegg (2).png" alt="YouTube" />
+            </a>
+            <a href="https://www.tiktok.com/@tonpseudo" target="_blank" title="TikTok">
+                <img src="ress/tiktok-icon.png" alt="TikTok" />
+            </a>
+            <a href="https://www.instagram.com/tonpseudo" target="_blank" title="Instagram">
+                <img src="ress/instagram-icon.png" alt="Instagram" />
+            </a>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
